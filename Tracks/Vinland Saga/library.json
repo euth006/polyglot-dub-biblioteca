@@ -1,12 +1,20 @@
 {
-  "name": "Vinland Saga",
+  "name": "Minha biblioteca",
   "tracks": [
     {
-      "site": "flixcloud.cc",
-      "path": "/e/r9upppv14ihg?v=2&a=0",
+      "anime": "Vinland Saga",
+      "season": 1,
+      "episode": 1,
+      "page": "https://lunarx.cz/anime/101348/1/1",
       "lang": "Português Brasil",
-      "file": "ep01-pt.mp3",
+      "file": "vinland-saga/ep01-pt.mp3",
       "offset": 0
+    },
+    {
+      "anime": "Vinland Saga",
+      "season": 1,
+      "lang": "Português Brasil",
+      "file": "vinland-saga/ep{ep}-pt.mp3"
     }
   ]
 }
